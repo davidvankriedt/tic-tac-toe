@@ -1,0 +1,19 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#game-container {
+    display: flex;
+    flex-wrap: wrap;
+    height: 900px;
+    width: 900px;
+}
+
+.box {
+    height: 295px;
+    width: 295px;
+    border: 1px solid black;
+}
