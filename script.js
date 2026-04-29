@@ -6,7 +6,7 @@ boxes = {};
 
 function checkWin() {
     if (Object.hasOwn(boxes, 'top-middle')) {
-        if ((boxes['top-left'] === player) && (boxes['top-middle'] === player) && (boxes['top-left'] === player)) {
+        if ((boxes['top-left'] === player) && (boxes['top-middle'] === player) && (boxes['top-right'] === player)) {
             return true;
         }
     }
